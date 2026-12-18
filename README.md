@@ -97,7 +97,7 @@ Reinforcement-Learning-for-LLMs/
 ├── utils/                     # Custom helper modules (data, eval, viz)
 ├── LICENSE
 ├── README.md                  # (this file)
-├── pre-commit-config.yaml
+├── .pre-commit-config.yaml
 └── requirements.txt           # pinned dependency versions (source of truth)
 ```
 
